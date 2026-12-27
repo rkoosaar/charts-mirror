@@ -1,5 +1,5 @@
 ---
 chartRegistry: https://firefly-iii.github.io/kubernetes
 chartName: firefly-iii
-chartVersion: 1.10.2
+chartVersion: 1.10.3
 artifactName: firefly-iii
